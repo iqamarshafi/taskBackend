@@ -10,10 +10,7 @@ const app = express();
 
 
 app.use(cors({
-  origin: [
-    'http://localhost:3000',
-    'https://task-master-btqg.vercel.app',
-  ],
+  origin: 'https://task-frontend-smoky.vercel.app',
   credentials: true,
 }));
 
